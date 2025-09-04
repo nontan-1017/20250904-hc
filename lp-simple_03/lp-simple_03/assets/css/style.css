@@ -1,0 +1,80 @@
+@charset "UTF-8";
+@import "https://unpkg.com/ress/dist/ress.min.css";
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  color: #333;  /* 文字色: */
+}
+
+.inner {
+  width: 1000px;  /* 幅: 1000px */
+  margin: auto;  /* 中央寄せ */
+}
+
+header {
+  background: url("../img/hero.jpg") center/cover no-repeat;  /* 背景: */
+  color: #fff;  /* 文字色: */
+  height: 50vh;  /* 高さ: */
+  text-align: center;
+  display: flex;  /* 子要素をフレックス */
+  flex-direction: column;
+  justify-content: center;
+}
+
+section {
+  width: 100%;  /* 幅: 100% */
+  padding: 80px 0;  /* 内余白上下: 80px */
+}
+
+section h2 {
+  margin-bottom: 1em;  /* 外余白-下: 1em */
+}
+
+section p {
+  line-height: 1.8;  /* 行間: 1.8文字分 */
+}
+
+section#first {
+  width: 1000px;  /* 幅: 1000px */
+  margin: auto;  /* 中央寄せ */
+  display: flex;  /* 子要素をフレックス */
+  background: url("https://placehold.jp/3d4070/ffffff/400x400.png") left center no-repeat;  /* 背景: */
+}
+
+section#first .inner {
+  width: 500px;  /* 幅: 500px */
+  margin-right: 0;  /* 外余白-右: 0 */
+  margin-left: auto;  /* 外余白-左: auto */
+}
+
+section#first p {
+  margin: 1em 0;
+}
+
+section#second .inner,
+section#third .inner {
+  text-align: center;
+}
+
+section#second p,
+section#third p {
+  margin-bottom: 3em;  /* 外余白-下: 3em */
+}
+
+section#second {
+  background: #f4f4f4;  /* 背景: */
+  padding-bottom: 0;  /* 内余白-下: 0 */
+}
+
+section#second .inner {
+  text-align: center;
+}
+
+footer {
+  background: #eee;  /* 背景: */
+  text-align: center;
+  padding: 20px 0;  /* 内余白-上下: 20px */
+}
